@@ -1,0 +1,13 @@
+{
+  "name": "hylian-policy-studio-community",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first policy and SOP authoring workspace.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node dev/test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

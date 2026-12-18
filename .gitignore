@@ -1,0 +1,20 @@
+# Local tooling
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+test-results/
+playwright-report/
+# Never commit real workspace data or exports
+*Backup*.json
+*backup*.json
+*.csv
+*.pdf
+*.docx
+*.log
